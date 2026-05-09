@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">SiNilai</string>
+
+    <!-- Judul Activity -->
+    <string name="title_main">Daftar Nilai Siswa</string>
+    <string name="title_tambah">Tambah Nilai Siswa</string>
+    <string name="title_edit">Edit Nilai Siswa</string>
+
+    <!-- Hint Form -->
+    <string name="hint_nama">Nama Siswa</string>
+    <string name="hint_nis">NIS</string>
+    <string name="hint_kelas">Kelas (contoh: XI IPA 2)</string>
+    <string name="hint_mapel">Mata Pelajaran</string>
+    <string name="hint_nilai">Nilai (0 - 100)</string>
+
+    <!-- Tombol -->
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_perbarui">Perbarui</string>
+    <string name="btn_hapus">Hapus</string>
+    <string name="btn_batal">Batal</string>
+
+    <!-- Lainnya -->
+    <string name="empty_state">Belum ada data nilai siswa.\nTekan tombol + untuk menambah data baru.</string>
+    <string name="cd_tambah">Tambah data siswa</string>
+    <string name="cd_hapus">Hapus data</string>
+    <string name="cd_kembali">Kembali</string>
+</resources>
